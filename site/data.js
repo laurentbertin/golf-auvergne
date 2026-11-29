@@ -1,35 +1,5 @@
 window.COMPETITIONS = [
   {
-    "id": "etangs__2026-11-28__soiree-asgs",
-    "golf_id": "etangs",
-    "golf_nom": "Golf des Étangs",
-    "type": "club",
-    "zone": "Loire",
-    "ville": null,
-    "formules": [
-      "autre"
-    ],
-    "moment": "soiree",
-    "equipe": false,
-    "ouverte": true,
-    "nom": "Soirée ASGS",
-    "date_debut": "2026-11-28",
-    "date_fin": "2026-11-28",
-    "format": null,
-    "depart": null,
-    "trous": null,
-    "sponsor": null,
-    "tarifs": null,
-    "description": null,
-    "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
-    "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
-    "source_type": "calendrier-image",
-    "derniere_maj": "2026-11-28",
-    "valide": true,
-    "recurrent": false,
-    "exclu": false
-  },
-  {
     "id": "val-dauzon__2026-11-29__competition-amene-un-pote",
     "golf_id": "val-dauzon",
     "golf_nom": "Golf du Val d'Auzon",
@@ -114,7 +84,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -144,7 +114,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golf-riom.fr/calendrier/",
     "source_url": "https://www.golf-riom.fr/wp-content/uploads/2026/09/Affiche-Competition-fin-de-saison.png",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -174,7 +144,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -204,7 +174,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -234,7 +204,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfderoyatcharade.fr/competitions1",
     "source_url": "https://www.golfderoyatcharade.fr/competitions1",
     "source_type": "royat",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -264,7 +234,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -294,7 +264,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -324,7 +294,37 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
+    "valide": true,
+    "recurrent": false,
+    "exclu": false
+  },
+  {
+    "id": "val-dauzon__2026-12-17__auzon-l-hivernale",
+    "golf_id": "val-dauzon",
+    "golf_nom": "Golf du Val d'Auzon",
+    "type": "club",
+    "zone": "Puy-de-Dôme",
+    "ville": null,
+    "formules": [
+      "individuel"
+    ],
+    "moment": "journee",
+    "equipe": false,
+    "ouverte": true,
+    "nom": "Auzon l’Hivernale !",
+    "date_debut": "2026-12-17",
+    "date_fin": "2026-12-17",
+    "format": "Individuel / Stableford",
+    "depart": "10:00",
+    "trous": null,
+    "sponsor": null,
+    "tarifs": "Droits de jeu par compétition Membre A.S 5€ Non membre A.S 10€",
+    "description": "Du nouveau cet hiver au Val d’Auzon! L’association sportive organise 4 compétitions de classement, 1 jeudi par mois de décembre 2026 à mars 2027. Réservée uniquement aux membres du club. A partir de 9h15 : Café & cake offerts par l’A.S 10h : shotgun (Individuel / Stableford) D’un côté, jouer ces compétitions c’est vous permettre de faire évoluer votre index. De l’autre côté, après chaque compétition jouée, un classement unique H/F et sur score en NET sera établi. Des points seront attribués selon les résultats de chacun. Au terme des 4 compétitions, un classement sera obtenu par addition de points cumulés par chaque participant, les meilleurs seront récompensés. Pas d’obligation de jouer les 4 compétitions pour prétendre à une récompense mais « bonus » à la clé pour les plus assidus! Droits de jeu par compétition Membre A.S 5€ Non membre A.S 10€ Règlement complet visible au club house. Votre inscription en ligne à partir du 11 jusqu’au mercredi 16 décembre avant 12h. Dès à présent par téléphone 0765256197",
+    "url_inscription": "https://www.golfduvaldauzon.fr/competitions/auzon-lhivernale/",
+    "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
+    "source_type": "valdauzon",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -354,7 +354,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/le-bistronome-vous-ses-suggestions-de-paques/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -384,7 +384,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/adhesion-association-sportive-2026/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-11-28",
+    "derniere_maj": "2026-11-29",
     "valide": true,
     "recurrent": false,
     "exclu": false
