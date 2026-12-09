@@ -24,7 +24,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfderoyatcharade.fr/competitions1",
     "source_url": "https://www.golfderoyatcharade.fr/competitions1",
     "source_type": "royat",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -54,7 +54,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -84,7 +84,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -114,7 +114,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -144,7 +144,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/auzon-lhivernale/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -174,7 +174,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/le-bistronome-vous-ses-suggestions-de-paques/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -204,7 +204,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/adhesion-association-sportive-2026/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-08",
+    "derniere_maj": "2026-12-09",
     "valide": true,
     "recurrent": false,
     "exclu": false
