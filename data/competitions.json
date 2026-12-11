@@ -1,35 +1,5 @@
 [
   {
-    "id": "royat__2026-12-10__pitch-putt-de-no-euml-l",
-    "golf_id": "royat",
-    "golf_nom": "Golf de Royat-Charade",
-    "type": "club",
-    "zone": "Puy-de-Dôme",
-    "ville": null,
-    "formules": [
-      "individuel"
-    ],
-    "moment": "journee",
-    "equipe": false,
-    "ouverte": true,
-    "nom": "Pitch & Putt de No&euml;l",
-    "date_debut": "2026-12-10",
-    "date_fin": "2026-12-10",
-    "format": "Stableford en ShotGun",
-    "depart": "09h30",
-    "trous": 18,
-    "sponsor": null,
-    "tarifs": null,
-    "description": null,
-    "url_inscription": "https://www.golfderoyatcharade.fr/competitions1",
-    "source_url": "https://www.golfderoyatcharade.fr/competitions1",
-    "source_type": "royat",
-    "derniere_maj": "2026-12-10",
-    "valide": true,
-    "recurrent": false,
-    "exclu": false
-  },
-  {
     "id": "champlong__2026-12-12__pitch-and-putt",
     "golf_id": "champlong",
     "golf_nom": "Domaine de Champlong",
@@ -54,7 +24,7 @@
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -84,7 +54,7 @@
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -114,7 +84,7 @@
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -144,7 +114,7 @@
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/auzon-lhivernale/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -174,7 +144,7 @@
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/le-bistronome-vous-ses-suggestions-de-paques/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -204,7 +174,7 @@
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/adhesion-association-sportive-2026/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "valide": true,
     "recurrent": false,
     "exclu": false
