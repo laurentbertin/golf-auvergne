@@ -24,7 +24,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-11",
+    "derniere_maj": "2026-12-12",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -54,7 +54,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-12-11",
+    "derniere_maj": "2026-12-12",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -84,7 +84,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-11",
+    "derniere_maj": "2026-12-12",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -114,7 +114,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/auzon-lhivernale/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-11",
+    "derniere_maj": "2026-12-12",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -144,7 +144,37 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/le-bistronome-vous-ses-suggestions-de-paques/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-11",
+    "derniere_maj": "2026-12-12",
+    "valide": true,
+    "recurrent": false,
+    "exclu": false
+  },
+  {
+    "id": "val-dauzon__2027-01-10__competition-de-la-galette",
+    "golf_id": "val-dauzon",
+    "golf_nom": "Golf du Val d'Auzon",
+    "type": "club",
+    "zone": "Puy-de-Dôme",
+    "ville": null,
+    "formules": [
+      "scramble-2"
+    ],
+    "moment": "journee",
+    "equipe": false,
+    "ouverte": true,
+    "nom": "Compétition de la Galette",
+    "date_debut": "2027-01-10",
+    "date_fin": "2027-01-10",
+    "format": "Scramble à 2",
+    "depart": "13:30",
+    "trous": null,
+    "sponsor": null,
+    "tarifs": "Droits de jeu : à déterminer Remise de prix à l’issue de l’enregistrement des résultats. L’association Sportive vous offrira la galette du Bistronome accompagnée de son verre de cidre! Votre inscription* jusqu’au samedi 9 janvier avant 12h00 et sous réserve de disponibilité, places limitées.",
+    "description": "13h30 : départ en Shotgun Scramble à 2 Droits de jeu : à déterminer Remise de prix à l’issue de l’enregistrement des résultats. L’association Sportive vous offrira la galette du Bistronome accompagnée de son verre de cidre! Votre inscription* jusqu’au samedi 9 janvier avant 12h00 et sous réserve de disponibilité, places limitées.",
+    "url_inscription": "https://www.golfduvaldauzon.fr/competitions/competition-de-la-galette-2/",
+    "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
+    "source_type": "valdauzon",
+    "derniere_maj": "2026-12-12",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -174,7 +204,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/adhesion-association-sportive-2026/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-11",
+    "derniere_maj": "2026-12-12",
     "valide": true,
     "recurrent": false,
     "exclu": false
