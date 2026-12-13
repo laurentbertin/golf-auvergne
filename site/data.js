@@ -1,35 +1,5 @@
 window.COMPETITIONS = [
   {
-    "id": "champlong__2026-12-12__pitch-and-putt",
-    "golf_id": "champlong",
-    "golf_nom": "Domaine de Champlong",
-    "type": "club",
-    "zone": "Loire",
-    "ville": null,
-    "formules": [
-      "autre"
-    ],
-    "moment": "journee",
-    "equipe": false,
-    "ouverte": true,
-    "nom": "Pitch and Putt",
-    "date_debut": "2026-12-12",
-    "date_fin": "2026-12-12",
-    "format": null,
-    "depart": null,
-    "trous": null,
-    "sponsor": null,
-    "tarifs": null,
-    "description": null,
-    "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
-    "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
-    "source_type": "champlong",
-    "derniere_maj": "2026-12-12",
-    "valide": true,
-    "recurrent": false,
-    "exclu": false
-  },
-  {
     "id": "etangs__2026-12-13__coupe-de-noel",
     "golf_id": "etangs",
     "golf_nom": "Golf des Étangs",
@@ -54,7 +24,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://golfdesetangs-savigneux.fr/calendrier/",
     "source_url": "https://golfdesetangs-savigneux.fr/wp-content/uploads/2026/06/CALENDRIER-2026-09062026.pdf",
     "source_type": "calendrier-image",
-    "derniere_maj": "2026-12-12",
+    "derniere_maj": "2026-12-13",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -84,7 +54,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-12",
+    "derniere_maj": "2026-12-13",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -114,7 +84,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/auzon-lhivernale/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-12",
+    "derniere_maj": "2026-12-13",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -144,7 +114,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/le-bistronome-vous-ses-suggestions-de-paques/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-12",
+    "derniere_maj": "2026-12-13",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -174,7 +144,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/competition-de-la-galette-2/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-12",
+    "derniere_maj": "2026-12-13",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -204,7 +174,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/adhesion-association-sportive-2026/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-12",
+    "derniere_maj": "2026-12-13",
     "valide": true,
     "recurrent": false,
     "exclu": false
