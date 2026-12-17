@@ -24,7 +24,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_url": "https://www.domaine-de-champlong.com/les-competitions.html",
     "source_type": "champlong",
-    "derniere_maj": "2026-12-16",
+    "derniere_maj": "2026-12-17",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -84,7 +84,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/le-bistronome-vous-ses-suggestions-de-paques/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-16",
+    "derniere_maj": "2026-12-17",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -114,7 +114,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/competition-de-la-galette-2/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-16",
+    "derniere_maj": "2026-12-17",
     "valide": true,
     "recurrent": false,
     "exclu": false
@@ -144,7 +144,7 @@ window.COMPETITIONS = [
     "url_inscription": "https://www.golfduvaldauzon.fr/competitions/adhesion-association-sportive-2026/",
     "source_url": "https://www.golfduvaldauzon.fr/les-competitions/",
     "source_type": "valdauzon",
-    "derniere_maj": "2026-12-16",
+    "derniere_maj": "2026-12-17",
     "valide": true,
     "recurrent": false,
     "exclu": false
