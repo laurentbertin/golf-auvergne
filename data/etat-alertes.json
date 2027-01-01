@@ -1,12 +1,11 @@
 {
   "_lisezmoi": "Golfs sans compétition à venir au dernier passage. Sert à n'alerter qu'au basculement, jamais en boucle. Réécrit par scripts/alerte-golfs-vides.mjs.",
-  "maj": "2026-12-31",
+  "maj": "2027-01-01",
   "golfs_vides": [
     "vichy-sc",
     "montpensier",
     "riom",
     "volcans",
-    "royat",
     "mont-dore",
     "haute-auvergne",
     "puy-en-velay",
